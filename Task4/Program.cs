@@ -52,6 +52,7 @@ class Program
 } 
         // Find the position of number 5
         int position = Array.IndexOf(numbers, 5);
+        
 
         Console.WriteLine("Position of 5: " + position);
     }
