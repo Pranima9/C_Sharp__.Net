@@ -1,0 +1,14 @@
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\bin\Debug\net10.0\T1_Encapsulation.exe
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\bin\Debug\net10.0\T1_Encapsulation.deps.json
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\bin\Debug\net10.0\T1_Encapsulation.runtimeconfig.json
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\bin\Debug\net10.0\T1_Encapsulation.dll
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\bin\Debug\net10.0\T1_Encapsulation.pdb
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\obj\Debug\net10.0\T1_Encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\obj\Debug\net10.0\T1_Encapsulation.AssemblyInfoInputs.cache
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\obj\Debug\net10.0\T1_Encapsulation.AssemblyInfo.cs
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\obj\Debug\net10.0\T1_Encapsulation.csproj.CoreCompileInputs.cache
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\obj\Debug\net10.0\T1_Encapsulation.dll
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\obj\Debug\net10.0\refint\T1_Encapsulation.dll
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\obj\Debug\net10.0\T1_Encapsulation.pdb
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\obj\Debug\net10.0\T1_Encapsulation.genruntimeconfig.cache
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T1_Encapsulation\obj\Debug\net10.0\ref\T1_Encapsulation.dll

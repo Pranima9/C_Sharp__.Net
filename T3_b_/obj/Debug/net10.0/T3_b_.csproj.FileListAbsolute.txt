@@ -1,0 +1,14 @@
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\obj\Debug\net10.0\T3_b_.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\obj\Debug\net10.0\T3_b_.AssemblyInfoInputs.cache
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\obj\Debug\net10.0\T3_b_.AssemblyInfo.cs
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\obj\Debug\net10.0\T3_b_.csproj.CoreCompileInputs.cache
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\bin\Debug\net10.0\T3_b_.exe
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\bin\Debug\net10.0\T3_b_.deps.json
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\bin\Debug\net10.0\T3_b_.runtimeconfig.json
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\bin\Debug\net10.0\T3_b_.dll
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\bin\Debug\net10.0\T3_b_.pdb
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\obj\Debug\net10.0\T3_b_.dll
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\obj\Debug\net10.0\refint\T3_b_.dll
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\obj\Debug\net10.0\T3_b_.pdb
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\obj\Debug\net10.0\T3_b_.genruntimeconfig.cache
+C:\Users\ACER\OneDrive\Desktop\workshop_5\T3_b_\obj\Debug\net10.0\ref\T3_b_.dll
