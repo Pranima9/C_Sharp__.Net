@@ -1,0 +1,16 @@
+@page "/profile"
+
+@code {
+    string photoPath = "images/student.png";
+    string studentName = "Merisha Gurung";
+    string courseName = ".NET MAUI Hybrid Training";
+    string batchYear = "2025";
+}
+
+<h1>Student Profile</h1>
+
+<img src="@photoPath" alt="Student Photo" width="200" />
+
+<p><strong>Name:</strong> @studentName</p>
+<p><strong>Course:</strong> @courseName</p>
+<p><strong>Batch Year:</strong> @batchYear</p>

@@ -1,0 +1,50 @@
+@page "/monkeys"
+
+@code {
+    // Simple class to hold monkey details
+    public class Monkey
+    {
+        public string Name { get; set; } = "";
+        public string Location { get; set; } = "";
+        public string Image { get; set; } = "";
+    }
+
+    // List containing the data from the task
+    List<Monkey> monkeys = new List<Monkey>
+    {
+        new Monkey
+        {
+            Name = "Baboon",
+            Location = "Africa & Asia",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/baboon.jpg"
+        },
+        new Monkey
+        {
+            Name = "Capuchin Monkey",
+            Location = "Central & South America",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/capuchin.jpg"
+        },
+        new Monkey
+        {
+            Name = "Blue Monkey",
+            Location = "Central and East Africa",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/bluemonkey.jpg"
+        }
+    };
+}
+
+<h1>Monkeys List</h1>
+
+@foreach (var monkey in monkeys)
+{
+    <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 15px; width: 300px;">
+        <h3>@monkey.Name</h3>
+        <img src="@monkey.Image" alt="@monkey.Name" width="250" />
+        <p><strong>Location:</strong> @monkey.Location</p>
+
+        @if (monkey.Name == "Baboon")
+        {
+            <p style="color: green;"><em>Fun Fact: Baboons are highly social!</em></p>
+        }
+    </div>
+}
