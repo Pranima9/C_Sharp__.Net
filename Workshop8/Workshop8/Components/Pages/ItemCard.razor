@@ -1,0 +1,11 @@
+<div class="card" style="width: 18rem; margin: 10px; padding: 10px; border: 1px solid #ccc;">
+    <h3>@Name</h3>
+    <p><strong>Ingredients:</strong> @Ingredients</p>
+    <p><strong>Price:</strong> $@Price</p>
+</div>
+
+@code {
+[Parameter] public string Name { get; set; } = "";
+[Parameter] public string Ingredients { get; set; } = "";
+[Parameter] public decimal Price { get; set; }
+}

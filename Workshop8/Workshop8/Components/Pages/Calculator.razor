@@ -1,0 +1,26 @@
+@page "/calculator"
+@layout ProductLayout
+
+<h1>Simple Calculator</h1>
+
+<div style="max-width: 300px;">
+    <div style="margin-bottom: 10px;">
+        <label>First Number:</label><br />
+        <input type="number" @bind="num1" class="form-control" />
+    </div>
+
+    <div style="margin-bottom: 10px;">
+        <label>Second Number:</label><br />
+        <input type="number" @bind="num2" class="form-control" />
+    </div>
+
+    <div style="margin-bottom: 10px;">
+        <button @onclick="() => Add()" class="btn btn-primary">Add (+)</button>
+        <button @onclick="() => Subtract()" class="btn btn-primary">Subtract (-)</button>
+        <button @onclick="() => Multiply()" class="btn btn-primary">Multiply (*)</button>
+        <button @onclick="() => Divide()" class="btn btn-primary">Divide (/)</button>
+    </div>
+
+    <h3>Result: @result</h3>
+</div>
+}

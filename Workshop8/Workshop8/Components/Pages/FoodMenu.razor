@@ -1,0 +1,29 @@
+@page "/foodmenu"
+@layout ProductLayout
+
+<h1>Food Menu</h1>
+
+<div style="display: flex; flex-wrap: wrap;">
+    @foreach (var item in items)
+    {
+        <ItemCard Name="@item.Name" 
+                  Ingredients="@item.Ingredients" 
+                  Price="@item.Price" />
+    }
+</div>
+
+@code {
+    public class Item
+    {
+        public string Name { get; set; } = "";
+        public string Ingredients { get; set; } = "";
+        public decimal Price { get; set; }
+    }
+
+    private List<Item> items = new List<Item>
+    {
+        new Item { Name = "Cheese Burger", Ingredients = "Beef, Cheese, Lettuce", Price = 8.50m },
+        new Item { Name = "Margherita Pizza", Ingredients = "Tomato, Cheese, Basil", Price = 12.00m },
+        new Item { Name = "Chicken Momo", Ingredients = "Chicken, Onion, Spices", Price = 6.00m }
+    };
+}
