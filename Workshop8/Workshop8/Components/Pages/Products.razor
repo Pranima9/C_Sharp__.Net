@@ -3,8 +3,34 @@
 
 <h1>Products</h1>
 
-<ul>
-    <li>Gaming Laptop</li>
-    <li>Wireless Headphones</li>
-    <li>Smart Watch</li>
-</ul>
+<div style="display: flex; flex-wrap: wrap;">
+    @foreach (var product in products)
+    {
+        <ProductCard 
+            ImageUrl="@product.ImageUrl"
+            Name="@product.Name"
+            Price="@product.Price"
+            LikesCount="@product.LikesCount" />
+    }
+</div>
+
+@code {
+    // 1. Define the Product class
+    public class Product
+    {
+        public string ImageUrl { get; set; } = "";
+        public string Name { get; set; } = "";
+        public decimal Price { get; set; }
+        public int LikesCount { get; set; }
+    }
+
+    // 2. Create a list of 5 products
+    private List<Product> products = new List<Product>
+    {
+        new Product { Name = "Gaming Laptop", Price = 1200.00m, LikesCount = 45, ImageUrl = "https://picsum.photos/200/150?random=1" },
+        new Product { Name = "Wireless Headphones", Price = 150.50m, LikesCount = 120, ImageUrl = "https://picsum.photos/200/150?random=2" },
+        new Product { Name = "Smart Watch", Price = 199.99m, LikesCount = 89, ImageUrl = "https://picsum.photos/200/150?random=3" },
+        new Product { Name = "Mechanical Keyboard", Price = 85.00m, LikesCount = 32, ImageUrl = "https://picsum.photos/200/150?random=4" },
+        new Product { Name = "Gaming Mouse", Price = 60.00m, LikesCount = 210, ImageUrl = "https://picsum.photos/200/150?random=5" }
+    };
+}
