@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "OHKjx6XhEzc=",
+  "success": true,
+  "projectFilePath": "D:\\Task2Demo\\Task2Demo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ACER\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.12\\microsoft.aspnetcore.app.internal.assets.10.0.12.nupkg.sha512"
+  ],
+  "logs": []
+}
